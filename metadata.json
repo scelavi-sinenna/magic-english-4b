@@ -1,0 +1,7 @@
+{
+  "name": "Magic English 4B",
+  "description": "An interactive and fun vocabulary learning app for 4th Grade English, featuring unit-based learning, spelling quizzes, and AI-powered pronunciation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
